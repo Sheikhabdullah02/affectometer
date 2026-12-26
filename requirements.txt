@@ -1,0 +1,8 @@
+datasets
+pandas
+requests
+groq
+openai
+scikit-learn
+matplotlib
+jupyter

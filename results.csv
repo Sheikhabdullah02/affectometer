@@ -1,0 +1,13 @@
+dataset,llama_model,prompt,texts,macro_f1,accuracy_percent
+CULEMO,8B,zero-shot,50,0.055,22.0
+CULEMO,8B,few-shot,50,0.096,16.0
+CULEMO,70B,zero-shot,50,0.1,30.0
+CULEMO,70B,few-shot,50,0.107,22.0
+GoEmotions,8B,zero-shot,60,0.289,30.0
+GoEmotions,8B,few-shot,59,0.331,37.3
+GoEmotions,70B,zero-shot,59,0.365,37.3
+GoEmotions,70B,few-shot,60,0.319,33.3
+MELD,8B,zero-shot,60,0.429,41.7
+MELD,8B,few-shot,60,0.515,55.0
+MELD,70B,zero-shot,60,0.472,60.0
+MELD,70B,few-shot,60,0.494,61.7
