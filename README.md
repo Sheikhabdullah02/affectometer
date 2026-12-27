@@ -1,4 +1,4 @@
-# Affectometer
+# Affectometer: emotion recognition with Llama 3
 
 Can a language model tell what someone is feeling? This study tests two Llama 3 models on TV dialogue, Reddit comments and short texts in five languages.
 
